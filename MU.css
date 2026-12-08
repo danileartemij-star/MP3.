@@ -1,0 +1,53 @@
+body{
+text-decoration: none;
+background-color: rgb(16, 16, 16);
+color: aliceblue;
+background-image: url(/1679270874_newphoto-club-p-chernaya-stena-s-liniyami-46.jpg);
+background-size: cover;
+}
+a{
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: 700;
+}
+.osnova{
+    display: flex;
+    width: 90px;
+}
+.oc{
+background-color: rgba(0, 0, 0, 0.679);
+width:60%;
+height: 100%;
+text-align: center;
+margin: 0 auto;
+padding: 10px;
+margin-bottom: 6em;
+}
+
+.oc img{
+width:100%;
+}
+.Header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+    color: #ffffff;
+    gap: 10px;
+    background-color: rgba(0, 0, 0, 0.544);
+    font-size: 20px;
+}
+.logo{
+    font-weight: bold;
+}
+.M{
+    width:100%;
+    height: 140px;
+    padding: 10PX;
+    text-align: center; 
+    font-size: 25px;
+}
+.audio {
+    width: 300px;
+    align-items: center;
+}
